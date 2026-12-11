@@ -1,42 +1,29 @@
-# Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
+# Ex.4   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 04/12/2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
 
 ## REQUIREMENTS:
-### ●	CURA 4.0 Software
+
 ### ●	 Autodesk Fusion 360
 ### ●	 System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-### Step 1.:- Duplicate all the geometric features for the given object using vernier caliper, measuring tapes or any instruments provided
-### Step 2.:- Design the geometric features in 3D using auto desk fusion 360.
-### Step 3.:- Save the file and export as .stl
-### Step 4.:- Check all Electrical connections in the 3D printer.
-### Step 5.:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option.
-### Step 6.:- Select the Pan option and select the extruder (left or right) for printing the design.
-### Step 7.:- Select the Move option for design print position in build tack plate and then after select the Rotate option for rotating the design easily printed and used low print material.
-### Step 8.:- select the Scale option for design scale according to build tack plate area and then
-### after click the start option and select printing option standard as shown in below figure.
-### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
-### Step 10.:- After generate the gcode format then follow the these instruction 
-  ###   ●	Switch on the 3d printer.
-  ###   ●	Place your Pen drive in USB.
-  ###   ●	Clean your surface bed plate.
-  ###   ●	Load your filament into the required extruder as per the requirement.
-  ###   ●	Wait until the nozzle & bed plate comes into the required temperature.
-  ###   ●	Close the doors of the 3d printer.
-  ###   ●	Open the file from the USB storage and select the Print option.
+### Create a hexagonal prism using the polygon tool for the bolt head.
+### Create a cylindrical shaft below the head using the cylinder tool.Apply the thread feature to the cylindrical shift using the helix/thread tool.
+### Adjust the dimensions, align all parts, and apply a metallic finish.
 
 ## Input:
+<img width="788" height="645" alt="Screenshot 2026-12-09 215448" src="https://github.com/user-attachments/assets/16f23f6e-4eab-46c9-aa96-5876cf4ed58d" />
 
 ### Output:
+<img width="597" height="290" alt="Screenshot 2026-12-09 215505" src="https://github.com/user-attachments/assets/614219e1-83a7-464d-8fbf-d3799d0233a3" />
 
 
-### Name:
-### Register Number:
+### Name: Heartlin Lavina B
+### Register Number: 26010989
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
